@@ -1,0 +1,6 @@
+{
+  "appId": "app.splitsmart.friends",
+  "appName": "SplitSmart",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
